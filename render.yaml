@@ -1,8 +1,0 @@
-
-services:
-  - type: web
-    name: hema-portfolio
-    runtime: static
-    buildCommand: ""
-    staticPublishPath: .
-    branch: main
